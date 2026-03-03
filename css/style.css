@@ -1,0 +1,92 @@
+@charset "utf-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&family=Unna:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+body{font-family: 'Quicksand Unna',sans-serif;color: #333;}
+
+.header{max-width: 1180px;margin: 0 auto;height: 120px;border-bottom: 1px solid#ddd;width: 95%}
+
+.gnb{display: flex;justify-content: flex-end;height: 50px;align-items: center;font-size: 14px;color: #666;}
+.gnb>li{margin: 0 10px;}
+
+.wrap{display: flex;justify-content: space-between;height: 70px;align-items: flex-end;font-weight:500;}
+
+.logo{width: 200px;height: 100px;display: flex;align-items: center;}
+.logo img{width: 100%;}
+.menu{display: flex;}
+.menu>li{line-height: 55px;}
+.menu>li>a{display: block;padding: 0 20px;transition: all 0.3s;}
+.menu>li>a:hover{background-color: #666;color: #fff;}
+
+.main{height: calc(100vh - 120px);position: relative;background-color: rgb(0, 0, 0);}
+.main>video{width: 100%;height: 100%;display: block;object-fit: cover;opacity: 0.3;}
+
+.main_title{position: absolute;top: 30%;color: #fff;max-width: 1180px;right: 0;left: 0;margin: auto;width: 95%;text-align: center;}
+.main_title>h1{font-size: 100px;font-weight: 400;}
+.main_title>p{font-size: 14px;font-weight: lighter;}
+.main_title>a{margin-top: 30px;display: block;border: 1px solid#fff;width: 30%;line-height: 30px;font-size: 11px;text-align: center;transition: all 0.5s;font-weight: bold;position: absolute;left: 35%;}
+.main_title>a:hover{background-color: #e0dede7c;color: #333;}
+
+.contents{width: 95%;max-width: 1180px;margin: 200px auto;}
+.contents>h2{text-align: center;}
+
+.notice{display: flex;margin-top: 50px;justify-content: space-between;}
+.notice>li{width: 22%;}
+.notice>li>a{display: block;}
+.notice>li>a img{width: 110%;height: 150px;}
+.notice>li>a h4{font-weight: bold;color: #464545;margin:10px 0;text-align: center;}
+
+
+
+
+.footer{background-color: rgb(51, 51, 51);color: rgb(136, 136, 136);padding:100px 0;}
+.inner{width: 95%;max-width: 1180px;margin: 0 auto;}
+.f_top{display: flex;justify-content: space-between;align-items: center;border-bottom:1px solid #888;}
+
+.f_menu{display: flex;}
+.f_menu>li{margin-left: 15px;font-weight: 600;}
+.copyright{padding-top: 20px;font-size: 12px;}
+
+
+
+
+
+
+
+
+
+
+/*모바일 일때 보이는 장면 또는 화면 줄일때 보이는 화면*/
+@media all and (max-width: 1024px){
+
+    .header{height: 70px;width: 100%;padding: 0 2.5%;box-sizing: border-box;background-color: rgba(255, 255, 255, 0.7);position: fixed;z-index: 10;}
+    .gnb,.menu{display: none;}
+    .m_btn{width: 70px;height: 70px;display: flex;flex-direction: column;justify-content: center;align-items: center;background: none;}
+    .m_btn>span{width: 30px;border-top: 3px solid#333;margin: 3px 0;}/*.m_btn,.m_btn>span 폰트어썸 안쓰고 햄버거 버튼 만들기*/
+
+    .m_nav{position: absolute;top: 70px;background-color: rgba(255, 255, 255, 0.9);width: 100%;left: 0;}
+    .m_menu>li>a{display: block;line-height: 40px;text-align: center;border-bottom:1px solid#ddd ;}
+
+    .m_gnb{display: flex;flex-wrap: wrap;justify-content: space-evenly;border-bottom:1px solid#ddd ;}
+    .m_gnb>li>a{display: block;line-height: 40px;padding: 0 15px;}
+
+    .main{height: calc(100vh - 70px);top: 70px;}
+    .main_title{text-align: center;}
+    .main_title>h1{font-size:10vw;}
+    .main_title>a{margin-left: auto;margin-right: auto;}
+
+    .news{flex-wrap: wrap;justify-content: space-evenly;}
+    .news>li{width: 45%;margin-bottom: 30px;}
+}
+@media all and (max-width: 560px){
+    .news>li{width:70%;margin-bottom: 40px;}
+    .news>li>a>img{height: 200px;}
+    .footer{padding: 50px 0;}
+    .f_top{flex-direction: column;padding-bottom: 20px;}
+    .copyright{text-align: center;}
+}
+
+
+@media all and (min-width: 1025px){
+    .mobile{display: none;}
+}
